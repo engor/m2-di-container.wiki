@@ -40,3 +40,6 @@ End
 ' specifying it as generic type of Bind
 Di.Bind<IDataProvider>( GetProductionProvider )
 ```
+
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.me/engor/10)
